@@ -1,129 +1,196 @@
-# 🏰 DungeonFall
+# DungeonFall
 
-**A masmorra despertou. Desça, lute e sobreviva!**
+> A masmorra despertou. Desça, lute e sobreviva!
 
-## 📖 Sobre o jogo
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PixiJS](https://img.shields.io/badge/PixiJS_8-E72264?style=for-the-badge)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 
-DungeonFall é um jogo de ação e sobrevivência ambientado em uma antiga masmorra tomada por uma força mágica corrompida. No papel de um jovem mago, o jogador deve enfrentar criaturas perigosas, sobreviver às ondas de inimigos e avançar pelos desafios da masmorra.
+![DungeonFall - Menu principal](screenshots/menu.png)
 
-### História
+## Jogue agora
 
-Há muitos anos, uma antiga masmorra surgiu nas profundezas de uma montanha próxima a uma pequena vila.
+DungeonFall está disponível gratuitamente e pode ser jogado diretamente pelo navegador, sem necessidade de instalação.
 
-Segundo antigas lendas, aquele lugar foi construído para guardar uma poderosa fonte de energia mágica. Um antigo Guardião foi encarregado de proteger esse poder e impedir que caísse nas mãos erradas.
+[![Jogar DungeonFall](https://img.shields.io/badge/JOGAR_AGORA-8B0000?style=for-the-badge&logo=gamepad&logoColor=white)](https://jogo-pixijs.pages.dev)
 
-Durante séculos, a masmorra permaneceu adormecida. Porém, algo mudou.
+**Acesse:** https://jogo-pixijs.pages.dev
 
-O Guardião, antes responsável por manter o equilíbrio daquele lugar, acabou sendo consumido pela própria fonte de energia que deveria proteger. Sua corrupção se espalhou por toda a masmorra, transformando criaturas pacíficas em monstros violentos e fazendo com que a própria estrutura do lugar se tornasse hostil.
+## Sobre o jogo
 
-Com o passar do tempo, criaturas começaram a abandonar as profundezas e atacar a vila próxima. Moradores desapareceram, plantações foram destruídas e o medo tomou conta da população.
+**DungeonFall** é um jogo 2D de ação e sobrevivência com elementos roguelike, desenvolvido utilizando PixiJS.
 
-Um jovem mago, aprendiz de um poderoso feiticeiro chamado Aldric, decide enfrentar a ameaça. Armado com seus conhecimentos arcanos e sua habilidade de controlar a magia, ele parte em direção à masmorra para destruir a fonte da corrupção e libertar tanto a vila quanto as criaturas que vivem naquele lugar.
+Ambientado em uma masmorra medieval de fantasia, o jogador assume o papel de um jovem mago que precisa enfrentar criaturas corrompidas, sobreviver a ondas de inimigos, derrotar chefes e aprimorar suas habilidades ao longo da jornada.
 
-Entretanto, durante sua jornada, descobrirá que nem todos os monstros são seus inimigos.
+O jogo combina uma estética pixel art com combate mágico, progressão de personagem e desafios de dificuldade crescente.
 
-## 🎯 Objetivo
+## História
 
-Sobreviver às ondas de inimigos, derrotar os chefes que aparecem ao longo da jornada e avançar pelas fases da masmorra até concluir o desafio.
+Uma antiga masmorra, localizada nas profundezas de uma montanha, abriga uma poderosa fonte de energia mágica.
 
-## 🛠️ Ferramentas e tecnologias
+O Guardião responsável por proteger esse poder foi consumido pela própria energia, espalhando a corrupção por toda a masmorra e transformando suas criaturas em monstros violentos.
 
-- **JavaScript** — linguagem utilizada no desenvolvimento.
-- **PixiJS 8** — biblioteca de renderização gráfica 2D.
-- **Vite 7** — ferramenta utilizada para executar o ambiente de desenvolvimento e gerar a versão de produção.
-- **HTML5 e CSS3** — estrutura e apresentação da aplicação no navegador.
+Com a vila ameaçada, um jovem mago, aprendiz do feiticeiro Aldric, parte em uma jornada para derrotar o Guardião e destruir a fonte da corrupção.
 
-## 🎮 Como jogar
+Entretanto, durante sua aventura, descobrirá que nem todos os monstros são seus inimigos.
 
-| Ação | Tecla |
-|---|---|
-| Movimentar o personagem | `W`, `A`, `S`, `D` ou teclas direcionais (`↑`, `↓`, `←`, `→`) |
+## Mecânicas e funcionalidades
+
+- Combate 2D com perspectiva top-down;
+- Sistema de combate baseado em ataques mágicos;
+- Progressão por fases e ondas de inimigos;
+- Confrontos contra chefes;
+- Diferentes tipos de inimigos;
+- Sistema de aprimoramentos com elementos roguelike;
+- Diálogos e progressão narrativa;
+- Interface com indicadores de vida e progresso;
+- Sprites e animações em pixel art;
+- Trilha sonora e efeitos sonoros;
+- Sistema de pausa e controle de áudio.
+
+## Controles
+
+| Ação | Teclas |
+|------|--------|
+| Movimentação | `W` `A` `S` `D` ou setas direcionais |
 | Lançar magia | `J` ou `Espaço` |
-| Pausar ou continuar | `P` ou `Esc` |
-| Escolher uma melhoria | `1`, `2` ou `3` |
+| Pausar / Continuar | `P` ou `Esc` |
+| Selecionar aprimoramento | `1` `2` `3` |
 | Avançar pela introdução | `Enter` ou `Espaço` |
 
-A magia é lançada na direção para a qual o personagem estiver olhando. Também é possível utilizar os botões exibidos na tela, como os controles de pausa e áudio.
+Os ataques mágicos são lançados na direção para a qual o personagem estiver olhando.
 
-## 💻 Instalação e execução
+## Gameplay
+
+### Exploração e combate
+
+| Primeira fase | Segunda fase |
+|:-------------:|:------------:|
+| ![Fase 1](screenshots/gameplay-fase-1.png) | ![Fase 2](screenshots/gameplay-fase-2.png) |
+
+### Chefes e progressão
+
+| Combate contra chefes | Sistema de aprimoramentos |
+|:---------------------:|:-------------------------:|
+| ![Boss](screenshots/gameplay-chefe.png) | ![Upgrades](screenshots/aprimoramentos.png) |
+
+## Tecnologias utilizadas
+
+| Tecnologia | Finalidade |
+|------------|------------|
+| JavaScript | Lógica e mecânicas do jogo |
+| PixiJS 8 | Renderização gráfica 2D |
+| Vite 7 | Ambiente de desenvolvimento e build |
+| HTML5 | Estrutura da aplicação |
+| CSS3 | Estilização da interface |
+| Cloudflare Pages | Hospedagem e distribuição |
+
+## Estrutura do projeto
+
+```text
+jogo-pixijs/
+├── public/
+├── screenshots/
+├── src/
+│   ├── config/
+│   │   ├── enemyVisuals.js
+│   │   ├── phases.js
+│   │   └── upgrades.js
+│   ├── entities/
+│   │   ├── Enemy.js
+│   │   └── Player.js
+│   ├── scenes/
+│   │   ├── GameScene.js
+│   │   └── MenuScene.js
+│   ├── systems/
+│   │   └── InputSystem.js
+│   ├── ui/
+│   │   └── HUD.js
+│   ├── config.js
+│   └── main.js
+├── index.html
+├── package.json
+└── README.md
+```
+
+O código foi organizado em módulos, separando as entidades, cenas, configurações, sistemas e componentes de interface.
+
+## Executando localmente
 
 ### Pré-requisitos
 
-- [Node.js](https://nodejs.org/) instalado (com npm).
-- Git instalado, caso queira clonar o repositório.
+- Node.js
+- npm
+- Git
 
-### 1. Clone o repositório
-
-```bash
-git clone URL_DO_REPOSITORIO
-```
-
-> Substitua `URL_DO_REPOSITORIO` pelo endereço HTTPS do repositório no GitHub. Se você já baixou os arquivos do projeto, pode pular esta etapa.
-
-### 2. Entre na pasta do projeto
+### Clone o repositório
 
 ```bash
-cd jogo-pixijs-main
+git clone https://github.com/Re-Rodrigues/jogo-pixijs.git
 ```
 
-### 3. Instale as dependências
+### Acesse o diretório
+
+```bash
+cd jogo-pixijs
+```
+
+### Instale as dependências
 
 ```bash
 npm install
 ```
 
-### 4. Inicie o jogo
+### Inicie o ambiente de desenvolvimento
 
 ```bash
 npm run dev
 ```
 
-O Vite exibirá no terminal o endereço local para acessar o jogo, normalmente `http://localhost:5173`. Abra esse endereço em um navegador.
+Acesse `http://localhost:5173` no navegador.
 
-### 5. Gerar a versão de produção
-
-Para gerar os arquivos otimizados do projeto, execute:
+### Build de produção
 
 ```bash
 npm run build
 ```
 
-Os arquivos gerados ficarão na pasta `dist/`.
+Os arquivos de produção serão gerados no diretório `dist/`.
 
-## 🖼️ Capturas de tela
+Para visualizar a versão de produção localmente:
 
-### Menu principal
+```bash
+npm run preview
+```
 
-![Menu principal do DungeonFall](screenshots/menu.png)
+## Hospedagem
 
-### Jogabilidade — Fase 1
+O projeto está publicado na plataforma **Cloudflare Pages**, permitindo que o jogo seja executado diretamente pelo navegador.
 
-![Gameplay da primeira fase](screenshots/gameplay-fase-1.png)
+- **Plataforma:** Cloudflare Pages
+- **Comando de build:** `npm run build`
+- **Diretório de saída:** `dist`
+- **URL:** https://jogo-pixijs.pages.dev
 
-### Enfrentando um chefe
+## Desenvolvedores
 
-![Gameplay durante o confronto com um chefe](screenshots/gameplay-chefe.png)
+Projeto desenvolvido por:
 
-### Escolha de aprimoramentos
-
-![Tela de escolha de aprimoramentos](screenshots/aprimoramentos.png)
-
-### Jogabilidade — Fase 2
-
-![Gameplay da segunda fase](screenshots/gameplay-fase-2.png)
-
-## 🎨 Créditos dos recursos gráficos
-
-Parte dos recursos visuais utilizados no jogo foi obtida no pacote **DungeonTileset II**, disponibilizado por **0x72**. Foram utilizados recursos como inimigos, barra de vida, elementos da interface (UI) e retratos (portraits).
-
-- Criador: [0x72](https://0x72.itch.io/dungeontileset-ii)
-- Pacote: [DungeonTileset II](https://0x72.itch.io/dungeontileset-ii)
-
-## 👥 Integrantes Grupo 19
-
+- **Renan Rodrigues da Silva** — [GitHub](https://github.com/Re-Rodrigues)
 - **Augusto Cezar de Almeida Pinto**
-- **Renan Rodrigues da Silva**
 
-## ▶️ Acesso ao jogo
+## Créditos
 
-O jogo pode ser executado localmente seguindo as instruções de instalação e execução acima. Um link público para jogar diretamente pelo navegador poderá ser adicionado aqui caso o projeto seja publicado em uma plataforma de hospedagem.
+Parte dos recursos gráficos utilizados no jogo pertence ao pacote DungeonTileset II, desenvolvido por 0x72.
+
+- **Artista:** 0x72
+- **Assets:** [DungeonTileset II](https://0x72.itch.io/dungeontileset-ii)
+
+Os recursos de terceiros pertencem aos seus respectivos criadores.
+
+---
+
+**DungeonFall — 2026**
+
+Desenvolvido como projeto acadêmico de desenvolvimento de jogos.
